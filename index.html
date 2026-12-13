@@ -3244,6 +3244,11 @@
         </div>
       </div>
       <div id="profileBody"></div>
+      <div class="ios-set" style="margin-top:16px">
+        <div class="ios-group">
+          <button class="ios-row" onclick="shareApp()"><span class="ios-l">Condividi l'app</span><span class="ios-v">📤</span></button>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -5403,6 +5408,21 @@ function showNextAchievementToast() {
     el.classList.remove('show');
     setTimeout(showNextAchievementToast, 350);
   }, 2200);
+}
+
+// ---------- condividi l'app ----------
+async function shareApp() {
+  const url = location.origin + location.pathname.replace(/index\.html$/, '');
+  try {
+    if (navigator.share) {
+      await navigator.share({ title: 'its tracker', text: 'Tengo traccia di serie e film con its tracker, provala!', url });
+    } else {
+      await navigator.clipboard.writeText(url);
+      showToast('Link copiato negli appunti');
+    }
+  } catch (e) {
+    if (e.name !== 'AbortError') showToast('Impossibile condividere su questo browser');
+  }
 }
 
 // ---------- confronto con un amico (via link, nessun dato lasciato sul server) ----------
