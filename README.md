@@ -4,18 +4,47 @@ Tv Series & Film Tracker App — app web (single-page, PWA installabile) per ten
 
 ## Funzionalità
 
-- **Libreria serie TV e film**: aggiungi titoli cercandoli su TMDB, categorie (Continua, In Pari, In Lista, In Arrivo per le serie; Visti, Da Vedere per i film), vista a griglia o a lista, filtro per genere.
-- **Ricerca**: ricerca testuale o sfoglia i titoli popolari, con lo stesso filtro per genere.
-- **Tracciamento episodi**: segna gli episodi visti stagione per stagione (anche tutti insieme), episodi futuri disabilitati finché non sono usciti.
-- **Continua a guardare**: rail con il prossimo episodio da vedere per ogni serie in corso.
-- **Swipe nella scheda dettaglio**: scorri a destra/sinistra tra le serie o i film della libreria senza chiudere e riaprire ogni volta.
-- **Statistiche e achievement**: ore viste, generi preferiti, andamento mensile, obiettivi sbloccabili.
-- **Anno in rassegna**: riepilogo annuale in formato storie, condivisibile.
-- **Commenti sugli episodi**: thread di risposte, menzioni @, like sui commenti — commentare richiede l'accesso con Google, mettere like è aperto a tutti. Reazioni rapide (emoji) sugli episodi.
-- **Profili pubblici e social**: cerca altre persone per nickname, segui/follower, feed attività degli amici, chat 1:1, notifiche (like, risposte, menzioni, messaggi) cliccabili, aggiungi alla tua libreria una serie/film visto sul profilo di un'altra persona.
-- **Accesso con Google e sync cloud**: login opzionale per sincronizzare libreria e profilo tra dispositivi tramite Firebase/Firestore.
-- **Import/Export**: backup e ripristino della libreria in formato JSON.
-- **Tema chiaro/scuro** e installazione come PWA.
+L'app ha cinque sezioni: **Serie**, **Film**, **Ricerca**, **Profilo** e **Social**. Il menu è in basso sul telefono e in alto su computer, e sul telefono si cambia scheda anche scorrendo col dito.
+
+### Serie e film
+
+- **Serie** divise in Continua, In Pari e In Lista. In Continua ci sono le serie che stai guardando, poi le prossime uscite e in fondo quelle ferme da tempo.
+- **Film** divisi in Visti e Da Vedere, con le saghe che stai seguendo.
+- **Tracciamento episodi**: tocca l'anello o scorri la riga per segnare il prossimo; nella scheda li segni per stagione, anche tutti insieme.
+- **Schede di dettaglio**: episodi, informazioni, cast e commenti, dove guardare il titolo, trailer, filmografia degli attori.
+- **Voti** a mezze stelle e una frase sui film visti.
+- **Ticker** in alto con prossime uscite, episodi nuovi, rinnovi, tempo che ti manca e altre notizie, a scelta.
+
+### Ricerca
+
+- Serie e film insieme; a ricerca vuota Top 10 della settimana, consigli per te e novità sulle piattaforme.
+- **Cosa guardo stasera?**: scegli serie o film e un genere, e l'app pesca un titolo.
+
+### Profilo
+
+- **Panoramica** con giorni di fila, record, calendario delle visioni e classifica; **Statistiche** e **Trofei**.
+- Livello in base alle ore viste, attori che vedi di più, confronto con un amico.
+- **Figurina** del profilo e **Anno in rassegna** in formato storie, da condividere.
+- **Condividi l'app**: in fondo alla pagina, manda il link a un amico.
+- Sezioni di Home e Profilo da riordinare o nascondere.
+
+### Social
+
+Per la parte social serve l'accesso con Google.
+
+- Ricerca persone per nickname, follower e seguiti, classifica tra amici.
+- **Feed** delle attività con reazioni, **Avvisi** e **Chat** 1:1.
+- Consiglia una serie o un film a un amico dalla sua scheda.
+- **Commenti sugli episodi** con risposte, menzioni @ e like.
+
+### Dati e aspetto
+
+- **Accesso con Google** facoltativo, per sincronizzare libreria e profilo tra dispositivi.
+- **Importa ed esporta** la libreria in formato JSON.
+- **Personalizzazione**: temi pronti, sfondo e colore principale, carattere dei titoli, angoli, densità, grandezza del testo, lista o griglia.
+- **Installabile** come PWA dalla schermata Home.
+
+I dati di serie e film provengono da [TMDb](https://www.themoviedb.org/). This product uses the TMDb API but is not endorsed or certified by TMDb.
 
 ## Deploy
 
